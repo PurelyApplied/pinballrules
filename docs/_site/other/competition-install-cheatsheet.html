@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset='utf-8'>
+  <script>
+    // Set the theme before the page draws so dark mode does not flash light first.
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('dark-mode'); } catch (e) {}
+      var dark = saved === null
+        ? window.matchMedia('(prefers-color-scheme: dark)').matches
+        : saved === 'true';
+      if (dark) document.documentElement.classList.add('dark-mode');
+    })();
+  </script>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,maximum-scale=2">
+  <link rel="stylesheet" type="text/css" media="screen"
+    href="/assets/css/style.css?v=4775fe6a0ddbc5fde6fcbcaffd8b37145a427731">
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Competition Install Master List | Pinball Rule Sheets</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Competition Install Master List" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="A repository of rulesheets for pinball machines" />
+<meta property="og:description" content="A repository of rulesheets for pinball machines" />
+<meta property="og:site_name" content="Pinball Rule Sheets" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Competition Install Master List" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"A repository of rulesheets for pinball machines","headline":"Competition Install Master List","url":"/other/competition-install-cheatsheet.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+
+<body>
+  <div id="header_wrap" class="outer">
+    <header class="inner">
+      <button type="button" id="dark-mode-toggle" aria-pressed="false" aria-label="Dark mode" title="Toggle dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      </button>
+      <h1 id="project_title">Pinball Rule Sheets</h1>
+      <h2 id="project_tagline">A repository of rulesheets for pinball machines</h2>
+    </header>
+  </div>
+
+  <div id="nav_wrap" class="outer">
+    <nav class="inner">
+      
+      <a href="/">Home</a>
+      
+      <a href="/rulesheet-master-list">Master List</a>
+      
+      <a href="/contribute">Contribute</a>
+      
+      <a href="/other">Other</a>
+      
+    </nav>
+  </div>
+
+  <div id="main_content_wrap" class="outer">
+    <section id="main_content" class="inner">
+      <h1 id="heading--top">Competition Install Master List</h1>
+<ul>
+  <li><a href="#heading--overview">General &amp; Manufacturer Overview</a></li>
+  <li><a href="#heading--stern">Stern Pinball Competition Settings</a></li>
+  <li><a href="#heading--classics">Bally &amp; Classic Settings</a></li>
+</ul>
+
+<p>This guide provides a quick-reference breakdown for Tournament Directors and competitive players on how <strong>Competition Mode</strong> and <strong>Competition Install</strong> alter game rules, mystery awards, and difficulty settings across various pinball machines.</p>
+
+<hr />
+
+<h2 id="heading--overview">General &amp; Manufacturer Overview</h2>
+
+<h3 id="stern-pinball-overview">Stern Pinball Overview</h3>
+
+<ul>
+  <li><strong>Warning:</strong> Changing to tournament mode will affect <strong>COINAGE</strong> and <strong>FREEPLAY</strong> settings on older Stern games (pre-High Roller Casino, High Roller Casino before 3.0 ROM, Data East, and Sega games).</li>
+  <li><strong>Spike 2 Games:</strong> Spike 2 games with the newer service menu will detail the exact changes before performing the install.</li>
+  <li><strong>Spike 3 Games:</strong> Spike 3 games with the newer service menu will detail the exact changes before performing the install.</li>
+</ul>
+
+<h4 id="setup-methods">Setup Methods:</h4>
+
+<ol>
+  <li><strong>Competition Mode (Standard Adjustments) or (quick menu new service menu):</strong>
+    <ul>
+      <li>Sets <code class="language-plaintext highlighter-rouge">Competition Mode: YES</code></li>
+      <li>Removes randomness from game features; Mystery awards follow a fixed order and reflexive settings lock to fixed values.</li>
+    </ul>
+  </li>
+  <li><strong>Competition Install (Utilities Menu):</strong>
+    <ul>
+      <li>Installs <strong>Competition</strong> (enables competition mode and alters adjustments) and <strong>Novelty</strong> (disables extra balls and specials).</li>
+    </ul>
+  </li>
+</ol>
+
+<h3 id="bally-overview">Bally Overview</h3>
+
+<ul>
+  <li>Setting Bally SS games to <strong>NOVELTY</strong> converts Extra Balls to <strong>25,000 points</strong> and Specials to <strong>50,000 points</strong>.</li>
+  <li>Toggles carry-over settings for Bonus, Bonus X, and other game features depending on the specific title.</li>
+</ul>
+
+<hr />
+
+<h2 id="heading--stern">Stern Pinball Competition Settings</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Game</th>
+      <th style="text-align: left">Mode / Install Type</th>
+      <th style="text-align: left">Key System Adjustments</th>
+      <th style="text-align: left">Fixed Awards &amp; Gameplay Changes</th>
+      <th style="text-align: left">Extra Ball Replacement / Limit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Avengers: Infinity Quest</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Bingo awards are fixed (Center column/row are Super Ball Save &amp; Light Portal Lock; all others are super modes). Mystery in fixed order.<br />Topper gems start gem mania: No<br />IC Gem Maina CPU Gird Award: No</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Competition Mode: On<br />Start with lockdown button: Off<br />Tilt Debounce: 1000ms<br />Instant Info Auto Scroll: Off</td>
+      <td style="text-align: left">Insider Connected Computer Gem Mania Award: Off.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Foo Fighters</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong> <em>(Pre-1.00)</em></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Mystery given in fixed order: 2.5M, Engine van upgrade, Advance spinner, Speakers van upgrade, Max tractor beam, Bomb van upgrade, 5M, +1x Bonus X, Light ball save, Light extra ball.</td>
+      <td style="text-align: left">Award 10M points.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong> <em>(V1.00+)</em></td>
+      <td style="text-align: left">Competition Mode: YES<br />Tilt Warnings: 2<br />Action Button Behavior: DISABLED<br />Timed Plunger / Flipper Launch: OFF</td>
+      <td style="text-align: left">Overlord difficulty: Medium (no target spotting inside)<br />Overlord lock: Empties at end of ball (2+ players)<br />Van mode timer: 40 seconds.</td>
+      <td style="text-align: left">Extra Ball Limit: NO EXTRA BALLS.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Game of Thrones</strong></td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Lannister Buttons: EXTRA HARD (4/game)<br />Targaryen Freeze Time: HARD (10s)<br />Dire Wolf Frequency: HARD (2/game)</td>
+      <td style="text-align: left">Swords Unlock Multipliers: HARD<br />Ram Hits for Multipliers: HARD<br />Two Bank Difficulty: EXTRA HARD (always times out)<br />Ball Save Timers: Blackwater/Wall (6s), Hand (8s), Iron Throne/Winter (10s)<br />Left Drops Award Lord of Light: OFF.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Ghostbusters</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Tobin Spirit Guide &amp; Slot Pops in fixed order<br />Negative Reinforcement: 1 correct guess per 10 ghosts collected (next guess always incorrect).</td>
+      <td style="text-align: left">Extra Ball Limit: No Extra Balls (Scoop never lights; no points awarded).</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Competition Mode: Yes<br />Player Language Select: No<br />Game Restart: No<br />Lost Ball Recovery: No</td>
+      <td style="text-align: left"><em>Recommended manual tweaks:</em> Set Midnight Madness to NO and Allow Scare Feature to NO.</td>
+      <td style="text-align: left">Extra Ball Limit: No Extra Balls.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Godzilla (Stern)</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Maser Mystery award in fixed order.</td>
+      <td style="text-align: left">Award 50M points instead.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Competition mode: On<br />Tilt Debounce: 1000ms<br />Start with lockdown button: Off<br />Planet X Unlock Normal</td>
+      <td style="text-align: left">Standard competition behavior active.</td>
+      <td style="text-align: left">Extra Ball Limit: No Extra Balls.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Guardians of the Galaxy</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Removes all randomness.</td>
+      <td style="text-align: left">Award 15M points instead.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Free Play: Yes<br />Player Language Select: No<br />Game Restart: No<br />Allow Left + Start End: Never<br />Lost Ball Recovery: No</td>
+      <td style="text-align: left">Groot M.B. Virtual Lock: Yes.</td>
+      <td style="text-align: left">Extra Ball Limit: No Extra Balls.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Metallica (remake)</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Coffin Locks Lit Behavior: Coffin,Captibe Ball<br />Resurrect Difficulty: Hard<br />Resurrect Number Hits Start: 4<br />Resurrect Number Hits Increment: 4<br />1st Captive Ball Extra Ball 10 <br />Virtual Coffin Lock YES<br />Unlimted Time In Crank It Up Modes YES</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Iron Maiden</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">1st drop target award: Advance Bonus X (instead of Light Orb)<br />Initial lit Eddie Battle fixed as Flight of Icarus.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Competition Mode: On<br />Secret Skillshots: Off</td>
+      <td style="text-align: left">Fear of the Dark is initially lit mode<br />Madness Mode Enabled: Off (Can I Play With Madness disabled).</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>JAWS</strong></td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">COMPETITION MODE: YES<br />TILT_WARNINGS: 2<br />COIN DOOR DISABLE TILT: YES<br />ACTION BUTTON BEHAVIOR: DISABLED<br />START BUTTON BEHAVIOR: SINGLE CREDIT</td>
+      <td style="text-align: left">Game Restart: NO<br />Lost Ball Recovery: NO<br />Timed Plunger / Flipper Launch: OFF<br />Target Game Time: NO TARGET TIME<br />Night mode lighting: classic</td>
+      <td style="text-align: left">EXTRA BALL LIMIT: NO EXTRA BALLS.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>JAMES BOND</strong></td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">COMPETITION MODE: YES<br />TILT_WARNINGS: 2<br />COIN DOOR DISABLE TILT: YES<br />ACTION BUTTON BEHAVIOR: DISABLED<br />START BUTTON BEHAVIOR: SINGLE CREDIT</td>
+      <td style="text-align: left">Game Restart: NO<br />Lost Ball Recovery: NO<br />Timed Plunger / Flipper Launch: OFF<br />Target Game Time: NO TARGET TIME<br />Virtual Lock: on</td>
+      <td style="text-align: left">EXTRA BALL LIMIT: NO EXTRA BALLS.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Jurassic Park (Stern)</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Amber Frenzy modes in fixed order (Pops, Targets, Slings, Ramps).</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Competition Mode: On<br />Tilt Debounce: 1000ms<br />Start with lockdown button: Off</td>
+      <td style="text-align: left">Smart Missile can award Invalid Frenzy: Off<br />Goat Mania: Off.<br />MAP - ALLOW DINO ESCAPES No</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Led Zeppelin</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">If Extra Ball Records set to Auto, EB lights at 5 records.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Competition mode: On<br />Start with lockdown button: Off</td>
+      <td style="text-align: left">Build Icarus During Multiball: No<br />Zeppelin MB lock difficulty: Medium (spell ROCK)<br />Lite Start Tour: requires +1 R ramp<br />Earn Sales from Active PF: No<br />Electric Magic: 3 completions of LED ZEP<br />Band Boosts: 0.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Rush</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Mystery awards in fixed order (Activate Instruments, 2.5M, Bonus X…)<br />Red Barchetta is initial Time Machine MB<br />Far Cry MB jackpots in fixed order.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Far Cry MB Difficulty: Medium (standups -&gt; timed R ramp -&gt; Side scoop lock)<br />Drops Stay Down on Full Set: No<br />Freewill add-a-ball set to 2 hits.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Star Wars (Stern)</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Mystery awards in fixed order<br />Shot multiplier maxes at 10x (instead of 20x)</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Competition mode: On</td>
+      <td style="text-align: left">Allow Missions to Stack: Off.<br />Tie Fighter Multiball starts at 50 Tie Fighters (instead of 35).<br />Multipliers Difficulty Hard<br />Hyperspace Mball Difficulty Hard</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Star Wars Fall Of The Empire</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Removes all randomness.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Competition mode: On</td>
+      <td style="text-align: left">Show Scores More Frequently On<br />Jedi Save Difficulty Medium<br />Battle of Hoth Muitball Difficulty Increase Medium</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>The Beatles</strong></td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Player Language Select: No<br />Game Restart: No<br />Allow Left + Start End: Never<br />Default game mode: Competition</td>
+      <td style="text-align: left">Main/Tax Man/AML MB ball save: 15s<br />Record magnet: Multiball only<br />Level to complete song: 3</td>
+      <td style="text-align: left">Extra Ball Limit: No Extra Balls (200K points awarded).<br />Special: 400K points awarded if disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>The Mandalorian</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Multiball always enabled treated as No (must start/complete Hunter Mission or drain)<br />First shot starts Ambush<br />The Foundry excludes Question Mark award.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Multiball Always Enabled: No<br />Start with lockdown button: Off<br />Default Game Mode: Competition<br />Player Game Mode: No</td>
+      <td style="text-align: left">Standard competition features forced.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>The Walking Dead</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">If 1st Walker EB set to Auto, lights at fixed kills.</td>
+      <td style="text-align: left">Award 2.5M points instead.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">Competition Mode: On<br />Bicycle Girl Lit at Start: No<br />Shot Modes Light/Start MB: Start<br />Multi-Kill Sequencing: Left to Right<br />Multi-Kill Carryover Horde: Yes<br />Horde Lost Advances Ball: Yes</td>
+      <td style="text-align: left">Only 1 drop target bank completion needed to light modes (modes cannot light during MB)<br />Multi-Kill value does NOT reset after Horde<br />Supplies/Combos/Cross-Bow/Bicycle Girl for Multi-Kill: Off<br />Prison/Well MB Super JP with Bomb: No<br />Draining/getting bit in Horde ends ball-in-play.</td>
+      <td style="text-align: left">Extra Ball Limit: No Extra Balls.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Venom</strong></td>
+      <td style="text-align: left"><strong>Competition Mode</strong></td>
+      <td style="text-align: left">Standard adjustments applied.</td>
+      <td style="text-align: left">Disables saved progress loading during Competition Mode.</td>
+      <td style="text-align: left">Disabled.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"> </td>
+      <td style="text-align: left"><strong>Competition Install</strong></td>
+      <td style="text-align: left">COMPETITION MODE: YES<br />TILT_WARNINGS: 2<br />ACTION BUTTON BEHAVIOR: DISABLED<br />START BUTTON BEHAVIOR: SINGLE CREDIT</td>
+      <td style="text-align: left">Coin Door Ball Saver: YES<br />Coin Door Disable Tilt: YES<br />Allow Left + Start End: Never<br />Timed Plunger / Flipper Launch: OFF</td>
+      <td style="text-align: left">EXTRA BALL LIMIT: NO EXTRA BALLS.</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="heading--classics">Bally &amp; Classic Settings</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Game / Platform</th>
+      <th style="text-align: left">Mode / Setting</th>
+      <th style="text-align: left">Specific Adjustments</th>
+      <th style="text-align: left">Gameplay &amp; Scoring Changes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Bally SS Games</strong></td>
+      <td style="text-align: left"><strong>Novelty Mode</strong></td>
+      <td style="text-align: left">System Dipswitches / Menu</td>
+      <td style="text-align: left">Extra Balls score 25,000 points; Specials score 50,000 points. Adjusts carry-over behavior for Bonus and Bonus X.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Viking (Bally)</strong></td>
+      <td style="text-align: left"><strong>Custom / Switch Settings</strong></td>
+      <td style="text-align: left">Switch #8 (Inline drops score 5 bonus advances)</td>
+      <td style="text-align: left">Toggles carryover for EB, Special, outlane 25k lights, and drop target point values. Extra Balls score 25,000; Specials score 50,000.</td>
+    </tr>
+  </tbody>
+</table>
+
+    </section>
+  </div>
+
+  <div id="footer_wrap" class="outer">
+    <footer class="inner">
+      <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+    </footer>
+  </div>
+
+  <script src="/assets/js/settings.js"></script>
+</body>
+
+</html>

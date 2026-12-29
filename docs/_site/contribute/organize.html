@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset='utf-8'>
+  <script>
+    // Set the theme before the page draws so dark mode does not flash light first.
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('dark-mode'); } catch (e) {}
+      var dark = saved === null
+        ? window.matchMedia('(prefers-color-scheme: dark)').matches
+        : saved === 'true';
+      if (dark) document.documentElement.classList.add('dark-mode');
+    })();
+  </script>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,maximum-scale=2">
+  <link rel="stylesheet" type="text/css" media="screen"
+    href="/assets/css/style.css?v=4775fe6a0ddbc5fde6fcbcaffd8b37145a427731">
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>How the rulesheets are organiaed | Pinball Rule Sheets</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="How the rulesheets are organiaed" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="A repository of rulesheets for pinball machines" />
+<meta property="og:description" content="A repository of rulesheets for pinball machines" />
+<meta property="og:site_name" content="Pinball Rule Sheets" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="How the rulesheets are organiaed" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"A repository of rulesheets for pinball machines","headline":"How the rulesheets are organiaed","url":"/contribute/organize.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+
+<body>
+  <div id="header_wrap" class="outer">
+    <header class="inner">
+      <button type="button" id="dark-mode-toggle" aria-pressed="false" aria-label="Dark mode" title="Toggle dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      </button>
+      <h1 id="project_title">Pinball Rule Sheets</h1>
+      <h2 id="project_tagline">A repository of rulesheets for pinball machines</h2>
+    </header>
+  </div>
+
+  <div id="nav_wrap" class="outer">
+    <nav class="inner">
+      
+      <a href="/">Home</a>
+      
+      <a href="/rulesheet-master-list">Master List</a>
+      
+      <a href="/contribute">Contribute</a>
+      
+      <a href="/other">Other</a>
+      
+    </nav>
+  </div>
+
+  <div id="main_content_wrap" class="outer">
+    <section id="main_content" class="inner">
+      <p>Files on Github are stored in repositories. To start, go to <a href="https://github.com/heyrocker/pinballrules">the homepage for the pinball rules repository.</a></p>
+
+<p><img src="/contribute/images/homepage.png" alt="A screenshot of the Pinball Rules repository on Github" /></p>
+
+<p>There are several tabs across the top, plus a listing of all the files and directories on the site. This is where we’ll concentrate right now. One of the directories is named “docs” which is where the rulesheets are held. Click that and you will get a listing like this.</p>
+
+<p><img src="/contribute/images/docs.png" alt="A screenshot of the docs directory on Github" /></p>
+
+<p>The rulesheets are divided into folders, with each folder representing one of the pinball manufacturers. Clicking a folder will reveal the rulesheets, and then clicking a rulesheet will open up its text.</p>
+
+<p><img src="/contribute/images/rulesheet.png" alt="A screenshot of the rulesheets listing on Github" /></p>
+
+<p>This guide is contained in the contribute folder, and can be contributed to or edited just like the rulesheets themselves!</p>
+
+<p>For more information, see <a href="editing">editing a rulesheet</a> or <a href="creating">creating a new rulesheet</a></p>
+
+    </section>
+  </div>
+
+  <div id="footer_wrap" class="outer">
+    <footer class="inner">
+      <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
+    </footer>
+  </div>
+
+  <script src="/assets/js/settings.js"></script>
+</body>
+
+</html>
