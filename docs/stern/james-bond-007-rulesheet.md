@@ -89,27 +89,27 @@ Shoot the right ramp to start a Villain Mode. Each mode is timed and can be chan
 
 The values for all modes start at 2.5M + 250k per shot, with modifiers applicable during certain modes.
 
-- **Trouble in Jamaica** (*Dr. No* | Yellow): Negotiate with "Dr. No" and learn about SPECTRE's plans with shots to the bumpers via either the bumper lane or the right orbit to build up an award, which can be cashed out by shooting the Dragon Tank. The mission ends after making 10 successful shots.
+- **Trouble in Jamaica** (*Dr. No* \| Yellow): Negotiate with "Dr. No" and learn about SPECTRE's plans with shots to the bumpers via either the bumper lane or the right orbit to build up an award, which can be cashed out by shooting the Dragon Tank. The mission ends after making 10 successful shots.
   - 75 seconds.
   - Bumpers increase the value for each Dragon Tank shot by about 20k.
   - The value for each Dragon Tank shot is added into the value for the next shot made to it.
 
-- **SPECTRE Island** (*Rosa Klebb* | Red): Navigate Rosa Klebb's training facilities. All nine major shots are lit to score. After completing all nine shots, the left eject and the DB5 eject must be made in order to win the mission.
+- **SPECTRE Island** (*Rosa Klebb* \| Red): Navigate Rosa Klebb's training facilities. All nine major shots are lit to score. After completing all nine shots, the left eject and the DB5 eject must be made in order to win the mission.
   - 70 seconds.
 
-- **The Incredible Laser Ray** (*Goldfinger* | Amber): Goldfinger has captured Bond and informed him of his evil plans! Three shots are lit at a time, and the Goldfinger target between the side ramp and right orbit is flashing. Shoot the Goldfinger target to light a different set of shots, and score a value incremented by 250k by shooting the lit shots. Make 7 total shots to light the DB5 eject to win the mission and escape from Goldfinger's clutches alive.
+- **The Incredible Laser Ray** (*Goldfinger* \| Amber): Goldfinger has captured Bond and informed him of his evil plans! Three shots are lit at a time, and the Goldfinger target between the side ramp and right orbit is flashing. Shoot the Goldfinger target to light a different set of shots, and score a value incremented by 250k by shooting the lit shots. Make 7 total shots to light the DB5 eject to win the mission and escape from Goldfinger's clutches alive.
   - 60 seconds.
 
-- **Disco Volante Demolition** (*Largo* | Orange): Make shots to the left eject, side ramp, or right ramp to infiltrate the Disco Volante. After making either ramp shot, the left eject will be the only shot lit. Make 10 shots to win the mission.
+- **Disco Volante Demolition** (*Largo* \| Orange): Make shots to the left eject, side ramp, or right ramp to infiltrate the Disco Volante. After making either ramp shot, the left eject will be the only shot lit. Make 10 shots to win the mission.
   - 70 seconds.
   - After making either ramp shot, the left eject is lit to score 2x the next shot value, 4x if made directly after the ramp as a combo.
 
-- **Feeding Frenzy** (*Blofeld* | Green): Blofeld has taken note of Bond's presence and has harsh punishments planned for his henchmen who fail to make the cut. Make 9 shots to the Bird 1 rocket or the drop targets in front of it to win the mission.
+- **Feeding Frenzy** (*Blofeld* \| Green): Blofeld has taken note of Bond's presence and has harsh punishments planned for his henchmen who fail to make the cut. Make 9 shots to the Bird 1 rocket or the drop targets in front of it to win the mission.
   - 40 seconds.
   - Direct shots to the rocket score 2x.
   - Progress cannot be made towards lighting locks for or starting **[Bird One Multiball](#heading--birdone)** during this mode.
 
-- **Diamonds of Destruction** (*Mr. Henderson* | Blue): Calibrate the satellite and destroy the missile testing facility with shots to the left eject, center loop, and right ramp are lit. One of those three shots will be flashing - it can be moved from left to right by shooting the spinner. Make 9 shots to win the mission.
+- **Diamonds of Destruction** (*Mr. Henderson* \| Blue): Calibrate the satellite and destroy the missile testing facility with shots to the left eject, center loop, and right ramp are lit. One of those three shots will be flashing - it can be moved from left to right by shooting the spinner. Make 9 shots to win the mission.
   - 70 seconds.
   - The flashing shot scores 2x.
 
@@ -119,24 +119,24 @@ Shoot the side ramp to start Henchmen Modes. Shooting the bumpers or Goldfinger 
 
 The values for all modes start at 2.5M + 250k per shot, with modifiers applicable during certain modes.
 
-- **Sinister Summit** (*Professor Dent* | Yellow): As Dent tells "Dr. No" about Bond, one yellow shot is lit at a time, which moves from the left to right side of the playfield. Shooting the Dragon Tank locks in the shot and starts another shot moving; shooting the rocket moves all locked in shots' position. Collect 10 yellow shots to win.
+- **Sinister Summit** (*Professor Dent* \| Yellow): As Dent tells "Dr. No" about Bond, one yellow shot is lit at a time, which moves from the left to right side of the playfield. Shooting the Dragon Tank locks in the shot and starts another shot moving; shooting the rocket moves all locked in shots' position. Collect 10 yellow shots to win.
   - 40 seconds.
   - Locked in, flashing shots score 2x, and if you have multiple locked-in shots, only one will flash at a time, in the order that you locked them in.
 
-- **Encounter on the Orient Express** (*Red Grant* | Red): Battle Red Grant and navigate through the train by shooting the right orbit, which will temporarily light all of the shots on the right side of the playfield for combo shots. Make 10 red shots to win.
+- **Encounter on the Orient Express** (*Red Grant* \| Red): Battle Red Grant and navigate through the train by shooting the right orbit, which will temporarily light all of the shots on the right side of the playfield for combo shots. Make 10 red shots to win.
   - 70 seconds.
   - Making combo shots scores 2x the value and 2x progress, and turns off the combo shots; except for the upper loop combo, which can be shot repeatedly.
 
-- **He Blew a Fuse** (*Oddjob* | Amber): Four shots are lit - the left ramp, the side ramp, the right orbit, and the right ramp. Once all four shots are made, shoot the rocket lane to win the mode and defeat Oddjob for 9M.
+- **He Blew a Fuse** (*Oddjob* \| Amber): Four shots are lit - the left ramp, the side ramp, the right orbit, and the right ramp. Once all four shots are made, shoot the rocket lane to win the mode and defeat Oddjob for 9M.
   - 60 seconds.
 
-- **Femme Fatale** (*Fiona Volpe* | Orange): Chase down Fiona by making the following seven shot sequence - left ramp, right ramp, left ramp, right orbit, side ramp, left ramp, DB5 eject. Make all seven shots to win.
+- **Femme Fatale** (*Fiona Volpe* \| Orange): Chase down Fiona by making the following seven shot sequence - left ramp, right ramp, left ramp, right orbit, side ramp, left ramp, DB5 eject. Make all seven shots to win.
   - 70 seconds.
 
-- **Arrange Usual Reception Please** (*Mr. Osato* | Green): Flee from Osato's clutches by making shots to the three ramps and the upper loop. Make 6 shots to light the left eject or DB5 eject to win the mode.
+- **Arrange Usual Reception Please** (*Mr. Osato* \| Green): Flee from Osato's clutches by making shots to the three ramps and the upper loop. Make 6 shots to light the left eject or DB5 eject to win the mode.
   - 70 seconds.
 
-- **Mr. Wint & Mr. Kidd** (*Mr. Wint & Mr. Kidd* | Blue): Witness the two henchmen's plans by shooting the left ramp, followed by the center lane to light the side and right ramps. Repeat this process 2 more times to win, with the third repeat requiring a shot to the right orbit in place of the center orbit.
+- **Mr. Wint & Mr. Kidd** (*Mr. Wint & Mr. Kidd* \| Blue): Witness the two henchmen's plans by shooting the left ramp, followed by the center lane to light the side and right ramps. Repeat this process 2 more times to win, with the third repeat requiring a shot to the right orbit in place of the center orbit.
   - 70 seconds.
   - Shots to the lit side ramp score 2x.
 
@@ -152,12 +152,12 @@ If a mode is active that prevents a countdown from starting, the SPECTRE targets
 
 Play all six countdowns for a **[wizard mode](#heading--miniwizard2)**.
 
-- **Troublesome Tarantulas** (*Dr. No* | Yellow): The right ramp and side ramp are lit for a 10M hurry-up that counts down over 15 seconds. Shooting any lit shot ends the mode. Side ramp scores 2x the value. Once completed, all mode timers are extended by 17 seconds, and **[007 Scoring](#heading--pfx)** is extended by 7 seconds.
-- **Deadly Dagger** (*From Russia With Love* | Red): The right orbit and side ramp are lit for a 10M hurry-up that counts down over 15 seconds. Shooting any lit shot ends the mode. Side ramp scores 2x the value. Once completed, all ball save timers are extended by 7 seconds.
-- **Death By Derby** (*Goldfinger* | Amber): The side ramp and DB5 eject are lit for a 10M hurry-up that counts down over 15 seconds. Shooting any lit shot ends the mode. Side ramp scores 2x the value. Once completed, the **[High Stakes mystery award](#heading--mystery)** is upgraded and will award 5 awards that cannot normally be obtained.
-- **Swimming With Sharks** (*Thunderball* | Orange): Left ramp, rocket lane, right orbit, and right ramp are lit for a 10M hurry-up. Once a hurry-up is collected at any shot, the next hurry-up is worth 10M more than the previous one. Mode ends after collecting all four hurry-ups. Once completed, *two* **[smart missiles](#heading--missiles)** are awarded instead of one, and each subsequent ball will start with +2 smart missiles.
-- **Outer Space Hijack** (*You Only Live Twice* | Green): Shoot the rocket lane 6 times for a hurry-up score starting at 10M. The first three shots have to be scored at the rocket lane or SPECTRE targets, but the last three can also be scored at the drop targets in front of it. Once completed, an add-a-ball is qualified at the action button - it can be used during any **multiball mode** by holding the action button (long press).
-- **Bath-O-Sub Bash** (*Diamonds Are Forever* | Blue): Left ramp, rocket lane, right orbit, and right ramp are lit for a 10M hurry-up. Once a hurry-up is collected at any shot, the next hurry-up is worth 10M more than the previous one. Mode ends after collecting all four hurry-ups. Once completed, all **[super modes](#heading--random)** (super pops, spinner, and rocket) are extended, such that they last until the end of the ball.
+- **Troublesome Tarantulas** (*Dr. No* \| Yellow): The right ramp and side ramp are lit for a 10M hurry-up that counts down over 15 seconds. Shooting any lit shot ends the mode. Side ramp scores 2x the value. Once completed, all mode timers are extended by 17 seconds, and **[007 Scoring](#heading--pfx)** is extended by 7 seconds.
+- **Deadly Dagger** (*From Russia With Love* \| Red): The right orbit and side ramp are lit for a 10M hurry-up that counts down over 15 seconds. Shooting any lit shot ends the mode. Side ramp scores 2x the value. Once completed, all ball save timers are extended by 7 seconds.
+- **Death By Derby** (*Goldfinger* \| Amber): The side ramp and DB5 eject are lit for a 10M hurry-up that counts down over 15 seconds. Shooting any lit shot ends the mode. Side ramp scores 2x the value. Once completed, the **[High Stakes mystery award](#heading--mystery)** is upgraded and will award 5 awards that cannot normally be obtained.
+- **Swimming With Sharks** (*Thunderball* \| Orange): Left ramp, rocket lane, right orbit, and right ramp are lit for a 10M hurry-up. Once a hurry-up is collected at any shot, the next hurry-up is worth 10M more than the previous one. Mode ends after collecting all four hurry-ups. Once completed, *two* **[smart missiles](#heading--missiles)** are awarded instead of one, and each subsequent ball will start with +2 smart missiles.
+- **Outer Space Hijack** (*You Only Live Twice* \| Green): Shoot the rocket lane 6 times for a hurry-up score starting at 10M. The first three shots have to be scored at the rocket lane or SPECTRE targets, but the last three can also be scored at the drop targets in front of it. Once completed, an add-a-ball is qualified at the action button - it can be used during any **multiball mode** by holding the action button (long press).
+- **Bath-O-Sub Bash** (*Diamonds Are Forever* \| Blue): Left ramp, rocket lane, right orbit, and right ramp are lit for a 10M hurry-up. Once a hurry-up is collected at any shot, the next hurry-up is worth 10M more than the previous one. Mode ends after collecting all four hurry-ups. Once completed, all **[super modes](#heading--random)** (super pops, spinner, and rocket) are extended, such that they last until the end of the ball.
 
 ## Q Branch: {#heading--gadgets}
 
@@ -167,37 +167,37 @@ Progress towards lighting Q Branch can be made during the game's various modes, 
 
 (*Q Branch modes that transition into 2-ball multiball are mutually exclusive and cannot be stacked with any other modes or multiball.*)
 
-- **Radioactive Reconnaissance** (*Dr. No* | Yellow):
+- **Radioactive Reconnaissance** (*Dr. No* \| Yellow):
   - Qualified by scoring enough **[bumper hits](#heading--random)**.
   - 40 seconds.
   - Take control of the Geiger Counter. All shots excluding the upper flipper shots are lit yellow during the mode for 3M, and a random shot scores 35M if made as the first shot (scores less the more shots you make before shooting it).
   - After you shoot a shot, the Geiger counter will react via a reading on the display and an audio cue to let you know how close you are to the main award shot.
 
-- **Attache Case** (*From Russia With Love* | Red):
+- **Attache Case** (*From Russia With Love* \| Red):
   - Qualified after six shots to the **[right orbit](#heading--random)**. The three circle inserts at the right orbit will show qualifying progression.
   - 70 seconds.
   - Make five shots to reveal the components of Q's attache case. The first and third shots are at the right orbit, which will always divert to the bumpers during this mode, and the second and fourth shots are randomly determined by the bumpers. The fifth shot will always be at the right ramp. 2M - 3M - 4M - 5M - 6M for the fifth and final shot.
   - Making the fifth shot starts **Hunted by Helicopter** 2-ball multiball. Bond must evade the clutches of a SPECTRE helicopter and take it down using the sniper rifle from the briefcase. Shoot all lit shots two times each for jackpot / double jackpot; one shot is lit white for a triple jackpot and can be toggled by the bumpers. Making all lit shots lights the side ramp for the super jackpot worth the jackpot total, ends the multiball, and returns to single-ball play. Jackpot value is a set 1M.
 
-- **DB5** (*Goldfinger* | Amber):
+- **DB5** (*Goldfinger* \| Amber):
   - Qualified after three shots to the **[DB5 eject](#heading--random)**. Progress is carried across balls.
   - 60 seconds.
   - Every shot to the lit left orbit and the DB5 eject reveals one of the amenities Q has provided for Bond in his signature vehicle. If the left orbit isn't lit, it can be relit with a shot to the DB5 eject. 6 total shots must be made to complete the mode. Spinner hits increase the next immediate shot value & the jackpot values scored during the subsequent multiball by 3k per spin.
   - On the sixth shot, **DB5** 2-ball multiball will start, as Bond takes his first "cool car" out for a spin. All shots are lit to score jackpots and light the DB5 eject for a double jackpot; making the lit shots from left to right will score double jackpots as well. Score all possible jackpots to light two more triple jackpots at the two upper flipper shots, then score the super jackpot at the DB5 eject worth the jackpot total to end the multiball. Jackpot value is 3M + any increases from the spinner prior.
 
-- **Power Pack** (*Thunderball* | Orange):
+- **Power Pack** (*Thunderball* \| Orange):
   - Qualified after three shots to the **[left eject](#heading--random)**. Progress is carried across balls.
   - 70 seconds.
   - Learn about the underwater jetpack from Q by shooting the left eject six times. Shooting the white arrow shots will increase the jackpot values scored during the following multiball by 1M + 250k per white shot made until the left scoop is shot again.
   - On the sixth shot, **Power Pack** 2-ball multiball will start. Using Q's underwater propulsion gadget, Bond single-handedly takes down SPECTRE's underwater forces. All shots are lit to score either a jackpot or double jackpot, and will light the left eject to score a triple jackpot (this can be collected up to three times). Score all possible jackpots to light two more triple jackpots at the two upper flipper shots, then score the super jackpot at the left eject worth the jackpot total to end the multiball. Jackpot value is 3M + any increases from the lit shots prior.
 
-- **Little Nellie** (*You Only Live Twice* | Green):
+- **Little Nellie** (*You Only Live Twice* \| Green):
   - Qualified after 20 shots to the **[rocket](#heading--random)**. Strong shots to the rocket register as multiple hits, and progress is carried across balls.
   - 70 seconds.
   - Learn about the assault helicopter's capabilities from Q. First, shoot the drop targets to increase the jackpot value by 40k per drop target, and then shoot the right ramp to advance and score the value. Repeat this sequence five times, shooting the right ramp five times in the process.
   - Making all five right ramp shots starts **Little Nellie** 2-ball multiball. SPECTRE makes another aerial attack, but this time Bond is more than prepared. Two lit jackpot shots move around the playfield from left to right - score 7 of these to light the drop targets for 3 more jackpots, followed by a double jackpot at the rocket, at which point the drop targets will reset for 3 more jackpots. After scoring three double jackpots this way, the side ramp is lit to score the super jackpot worth the jackpot total and end the multiball. Jackpot value is 3M + any increases from the drop targets prior.
 
-- **Q's Ring** (*Diamonds Are Forever* | Blue):
+- **Q's Ring** (*Diamonds Are Forever* \| Blue):
   - Qualified after 400 **[spinner spins](#heading--random)**.
   - 60 seconds.
   - Test the electromagnet ring on slot machines by shooting the flashing blue shots. All nine shots must be made to win the mode for 1M a shot, with 2M awarded for the final shot.
