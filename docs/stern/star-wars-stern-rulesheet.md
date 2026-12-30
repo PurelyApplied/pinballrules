@@ -89,20 +89,20 @@ If a mode isn't already active, shooting any qualified planet's shot will allow 
 Winning two missions lights the left ramp for **[extra ball](#heading--extraball)**. Attempting all four final multiball modes is required to qualify the final wizard mode, **[Jedi Multiball](#heading--wizard)**. After a mode is completed, it can only be played again after the wizard mode has ended.
 
  - **Death Star**: Shoot the left mini-loop to light these modes.
-   - *I: Rescue the Princess* (Luke | Leia | R2 | Han) - Complete 4 hurry-up shots at the left orbit, both sides of the mini-loop, and the right ramp. Base value of the first hurry-up is 2M and reach subsequent hurry-up is worth the (multiplied) value of the previous plus 2M. Caps at 25M. [:arrow_forward:](https://youtu.be/Oc_gipo7Bls?t=24828)
-   - *II: Escape the Death Star* (Luke | Leia) - Shoot 3 mini-loops, then shoot an orbit before the timer runs out to escape. If the timer runs out on the orbit shot, you will have to shoot the three inner loops again.
+   - *I: Rescue the Princess* (Luke \| Leia \| R2 \| Han) - Complete 4 hurry-up shots at the left orbit, both sides of the mini-loop, and the right ramp. Base value of the first hurry-up is 2M and reach subsequent hurry-up is worth the (multiplied) value of the previous plus 2M. Caps at 25M. [:arrow_forward:](https://youtu.be/Oc_gipo7Bls?t=24828)
+   - *II: Escape the Death Star* (Luke \| Leia) - Shoot 3 mini-loops, then shoot an orbit before the timer runs out to escape. If the timer runs out on the orbit shot, you will have to shoot the three inner loops again.
      - *II: Escape the Death Star* (Han) - Pilot the Millennium Falcon by shooting both mini-loops or both orbits once, then shoot the left ramp to escape.
-   - *III: Fight TIE Fighters* (Luke | Han) - Shoot any of the flashing purple shots (all major shots) to light the TIE Fighter target for about 10 seconds. Shoot the lit TIE Fighter target four times to win.
+   - *III: Fight TIE Fighters* (Luke \| Han) - Shoot any of the flashing purple shots (all major shots) to light the TIE Fighter target for about 10 seconds. Shoot the lit TIE Fighter target four times to win.
    - *Final: Destroy the Death Star* - Shoot the ramps to light a 10-second hurry-up at the left mini-loop to deal damage to the Death Star. Collect three hurry-ups, increasing in value for each successful collect, to destroy the technological terror that the Empire has constructed and start **[Victory Multiball](#heading--victorymb)**.
 
 - **Endor**: Shoot the left ramp to qualify and start these modes.
    - *I: Speeder Bike Chase* (Luke) - Shoot the flashing green shots to progress the chase. Each shot is on a 15-second timer; if this timer runs out, you will fall back a shot and have to make it again.
    - *II: Throne Room Duel* (Luke) - Make combo shots to both the left and right ramp three times, and shoot the right mini-loop to increase their value. After the first ramp shot, the other will be on a short timer; if the timer runs out, the FORCE targets will flash to relight the ramps for another try.
-   - *III: Knockout Shield Generator* (Leia | R2 | Han) - Complete 4 flashing green shots (mini-loops, ramps) to unlock the door to the shield generator, then complete the same 4 green shots that were made earlier to finish the mode. Target shots during this mode score small points and increase the shot values.
+   - *III: Knockout Shield Generator* (Leia \| R2 \| Han) - Complete 4 flashing green shots (mini-loops, ramps) to unlock the door to the shield generator, then complete the same 4 green shots that were made earlier to finish the mode. Target shots during this mode score small points and increase the shot values.
    - *Final: Battle Above Endor*: To destroy the Death Star, you need to first light the left mini-loop by completing three other shots before the timer runs out. Each shot will start a timer for the next shot, which can be increased by shooting the 3-bank of standup targets. If the timer runs out, the Death Star will destroy a Capital ship and an additional 3 shots must be made. Once the inner left loop is lit, shoot it to destroy the Death Star and start **[Victory Multiball](#heading--victorymb)**.
 
 - **Hoth**: Shoot the right mini-loop to qualify and start these modes.
-  - *I: Navigate the Asteroid Field* (Leia | Han) - Another way to start the **[Video Mode](#heading--videomode)**. If Video Mode was lit via the **[FORCE targets](#heading--force)** and this mode was selected, the video mode will be advanced a level as compensation.
+  - *I: Navigate the Asteroid Field* (Leia \| Han) - Another way to start the **[Video Mode](#heading--videomode)**. If Video Mode was lit via the **[FORCE targets](#heading--force)** and this mode was selected, the video mode will be advanced a level as compensation.
   - *II: Cloud City Escape* (Leia) - Shoot both ramps, then both orbits. The right mini-loop will light to complete the mode on a 10-second timer for the total value, but draining or waiting until the timer runs out will also finish the mode.
     - *II: Duel on Cloud City* (Luke) - Make five shots to the FORCE targets, and shoot the ramps to increase the values for each target. Complete the mode at the right mini-loop.
   - *III: Repair the Hyperdrive* (R2) - Shoot any blue shot to light the left mini-loop for a hurry-up; collect the hurry-up to win the mode.
@@ -110,8 +110,8 @@ Winning two missions lights the left ramp for **[extra ball](#heading--extraball
   - *Final: Escape from Hoth* - Shoot the left orbit 3 times to prepare the ion cannon, then make any shot to the 3-bank to fire it; shoot either mini-loop 4 times to take down the AT-AT Walker with a tow cable. After completing both tasks, which run concurrently, shoot the last two ramp shots to escape from Darth Vader, then the right loop to start **[Victory Multiball](#heading--victorymb)**.
 
 - **Tatooine**: Shoot the right scoop to qualify and start these modes.
-  - *I: Get to the Escape Pod* (Leia | R2) - Complete 5 orange shots (orbits, mini-loops, left ramp) to complete the mode.
-  - *II: Escape from Mos Eisley* (Luke | R2 | Han) - Shoot either ramp once to light the left mini-loop to complete the mode. The value can be built with further shots to the ramps.
+  - *I: Get to the Escape Pod* (Leia \| R2) - Complete 5 orange shots (orbits, mini-loops, left ramp) to complete the mode.
+  - *II: Escape from Mos Eisley* (Luke \| R2 \| Han) - Shoot either ramp once to light the left mini-loop to complete the mode. The value can be built with further shots to the ramps.
   - *III: The Rancor* (Luke) - Shoot ramps to light the 3-Bank of standup targets to damage the Rancor. The value can be built up with further ramp shots; and the second 3-Bank hit requires both ramps to be made to qualify it.
   - *Final: Escape from Tatooine*: Alternate shots between the left ramp and right mini-loop to progress the story of Luke getting to Jabba's yacht, retrieving Leia, and escaping the yacht. There are 9 parts to the story. Along the way, shots to the 3-Bank, right ramp, and right scoop will increase your award value. **[Victory Multiball](#heading--victorymb)** begins on the final shot of the multiball.
 
